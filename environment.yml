@@ -1,0 +1,6 @@
+name: alter-cdr
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13.12
+  - pip
